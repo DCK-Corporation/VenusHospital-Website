@@ -86,7 +86,7 @@ export function InternationalSection() {
           <div className="relative order-1 lg:order-2">
             <div className="relative rounded-2xl overflow-hidden shadow-2xl transform lg:rotate-2 hover:rotate-0 transition-transform duration-500">
               <img
-                src="src/assets/IMG_5974.jpg"
+                src="https://srv1518-files.hstgr.io/fc1c96c90a354f0e/files/check/IMG_5974.jpg"
                 alt="International Patient Care at Venus Hospital"
                 className="w-full h-full object-cover"
               />

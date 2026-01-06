@@ -1,6 +1,6 @@
 import ServicePageLayout from "@/components/services/ServicePageLayout";
 import { Ear } from "lucide-react";
-import hospitalImage from "@/assets/IMG_5616.jpg";
+import hospitalImage from "https://srv1518-files.hstgr.io/fc1c96c90a354f0e/files/check/IMG_5616.jpg";
 
 const HearingCare = () => {
   return (

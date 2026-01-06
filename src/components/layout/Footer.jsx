@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { Phone, Mail, MapPin, Clock, Facebook, Twitter, Instagram, Linkedin } from "lucide-react";
-import logo from "@/assets/venus-hospital-logo.png";
+
+const LOGO_URL = "https://srv1518-files.hstgr.io/fc1c96c90a354f0e/files/check/venus-hospital-logo.png";
 
 const quickLinks = [
   { name: "Home", path: "/" },
@@ -33,7 +34,7 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {/* Logo & About */}
           <div className="space-y-4">
-            <img src={logo} alt="Venus Hospital" className="h-16 w-auto bg-white p-2 rounded-lg" />
+            <img src={LOGO_URL} alt="Venus Hospital" className="h-16 w-auto bg-white p-2 rounded-lg" />
             <p className="text-sm text-background/70 leading-relaxed">
               Venus Hospital is your reliable first point of contact for quality healthcare
               in Avissawella—providing round-the-clock OPD services supported by experienced

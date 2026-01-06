@@ -1,6 +1,6 @@
 import ServicePageLayout from "@/components/services/ServicePageLayout";
 import { FlaskConical } from "lucide-react";
-import laboratoryImage from "@/assets/IMG_5764.jpg";
+import laboratoryImage from "https://srv1518-files.hstgr.io/fc1c96c90a354f0e/files/check/IMG_5764.jpg";
 const Laboratory = () => {
   return (
     <ServicePageLayout

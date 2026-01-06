@@ -1,6 +1,7 @@
 import { Calendar, Stethoscope, Eye, FlaskConical, Phone } from "lucide-react";
 import { Link } from "react-router-dom";
-import logo from "@/assets/venus-hospital-logo.png";
+
+const LOGO_URL = "https://srv1518-files.hstgr.io/fc1c96c90a354f0e/files/check/venus-hospital-logo.png";
 
 const quickLinks = [
   { icon: Calendar, label: "Book Appointments", href: "/appointments" },
@@ -15,7 +16,7 @@ const MiddleNav = () => {
       <div className="container mx-auto px-4 flex flex-wrap items-center justify-between gap-4">
         {/* Logo */}
         <Link to="/" className="flex-shrink-0">
-          <img src={logo} alt="Venus Hospital" className="h-14 w-auto" />
+          <img src={LOGO_URL} alt="Venus Hospital" className="h-14 w-auto" />
         </Link>
 
         {/* Quick Links */}

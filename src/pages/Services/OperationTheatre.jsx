@@ -1,6 +1,7 @@
 import ServicePageLayout from "@/components/services/ServicePageLayout";
 import { Scissors } from "lucide-react";
-import operationTheatreImage from "@/assets/IMG_5616.jpg";
+
+const operationTheatreImage = "https://srv1518-files.hstgr.io/fc1c96c90a354f0e/files/check/IMG_5616.jpg";
 
 const OperationTheatre = () => {
   return (
@@ -8,6 +9,7 @@ const OperationTheatre = () => {
       title="Operation Theatre"
       subtitle="Modern surgical facilities for various procedures"
       icon={Scissors}
+      image={operationTheatreImage}
       description="We take pride in possessing the highest standard and sterilized modern operation theatre in the area constructed with ultra modern Japanese and German Technology. Our surgical team follows internationally accepted protocols, supported by advanced equipment and a sterile environment. We perform a wide range of surgical procedures with utmost precision and care, ensuring patient safety and successful outcomes."
       features={[
         "Ultra modern Japanese and German Technology",
